@@ -6,7 +6,7 @@ import 'firebase_options.dart';
 // Screens
 import 'splash_screen.dart';
 import 'login_page.dart';
-import 'signup_page.dart';
+import 'Signup_page.dart';
 import 'home_page.dart';
 import 'cart_page.dart';
 import 'order_confirmation.dart';
