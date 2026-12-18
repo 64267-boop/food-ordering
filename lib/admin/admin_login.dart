@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 // Import the AdminService logic from the services folder
-import '../../services/admin_service.dart';
+import '../services/admin_service.dart';
 
 // FIX: Import the AdminDashboard widget using a prefix to avoid the AdminService naming conflict.
 // NOTE: Assuming the AdminDashboard class is defined in admin_dashboard.dart.
