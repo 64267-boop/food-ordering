@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart'; // Added missing import
 import 'package:provider/provider.dart';
-import '../../services/admin_service.dart';
+import '../services/admin_service.dart';
 import 'manage_food_items.dart';
 import 'manage_orders.dart';
 import 'manage_users.dart';
