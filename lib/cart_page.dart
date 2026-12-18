@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../services/firestore_service.dart';
-import '../models/cart_item.dart';
+import 'services/firestore_service.dart';
+import 'models/cart_item.dart';
 import 'order_confirmation.dart';
 
 class CartPage extends StatefulWidget {
