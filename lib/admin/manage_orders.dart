@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
 // Assuming paths are correct
-import '../../services/admin_service.dart';
-import '../../models/order.dart';
+import '../services/admin_service.dart';
+import '../models/order.dart';
 
 class ManageOrders extends StatefulWidget {
   const ManageOrders({super.key});
