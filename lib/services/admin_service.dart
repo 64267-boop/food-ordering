@@ -130,7 +130,7 @@ class AdminService with ChangeNotifier {
         .snapshots()
         .map((snapshot) {
       return snapshot.docs
-          .map((doc) => Order.fromFirestore(doc.data()! as DocumentSnapshot<Map<String, dynamic>>, doc.id))
+          .map((doc) => Order.fromFirestore(doc, doc.id))
           .toList();
     });
   }
@@ -142,7 +142,7 @@ class AdminService with ChangeNotifier {
         .snapshots()
         .map((snapshot) {
       return snapshot.docs
-          .map((doc) => Order.fromFirestore(doc.data()! as DocumentSnapshot<Map<String, dynamic>>, doc.id))
+          .map((doc) => Order.fromFirestore(doc, doc.id))
           .toList();
     });
   }
